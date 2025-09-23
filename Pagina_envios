@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Empresa de Mensajería</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Barra de navegación principal -->
+    <nav class="navbar">
+        <ul>
+            <li class="dropdown">
+                <a href="#">Home</a>
+                <div class="dropdown-content">
+                    <a href="#">Información de la empresa</a>
+                    <a href="#">Rastrear (Tracking)</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="#">Servicios</a>
+                <div class="dropdown-content">
+                    <a href="#">Rastrear (Tracking)</a>
+                    <a href="#">Puerta a puerta</a>
+                    <a href="#">Interdepartamental</a>
+                    <a href="#">Intradepartamental</a>
+                    <a href="#">Transporte de contenedores (Drayage)</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="#">Contratos</a>
+                <div class="dropdown-content">
+                    <a href="#">Carbones del Cerrejón</a>
+                    <a href="#">Drummond</a>
+                    <a href="#">Ecopetrol</a>
+                </div>
+            </li>
+            <li>
+                <a href="#">Contáctenos</a>
+            </li>
+        </ul>
+    </nav>
+    <!-- Barra de búsqueda de tracking arriba a la izquierda -->
+    <div class="tracking-bar">
+        <form id="trackingForm">
+            <label for="trackingInput">Número de guía:</label>
+            <input type="text" id="trackingInput" placeholder="Ingrese el número de guía" required>
+            <button type="submit">Rastrear</button>
+        </form>
+        <div id="trackingResult"></div>
+    </div>
+    <!-- Carrusel de imágenes -->
+    <section class="carousel-container">
+        <div class="carousel">
+            <img src="mensajeria-bicicleta.png" alt="Mensajero entregando paquete">
+            <img src="camion-mensajeria.png" alt="Camión de mensajería">
+            <img src="equipo-almacen.png" alt="Equipo en almacén">
+        </div>
+    </section>
+    <!-- Testimonios -->
+    <section class="testimonials">
+        <h2>Testimonios</h2>
+        <div class="testimonial">
+            <p>"Nuestra operación con Carbones del Cerrejón ha sido optimizada por la eficiencia y responsabilidad de esta empresa de mensajería. Son realmente confiables."</p>
+            <span>- Carbones del Cerrejón</span>
+        </div>
+        <div class="testimonial">
+            <p>"Elegimos sus servicios por la calidad y la rapidez en la entrega de documentos y paquetes. Recomendados por Drummond."</p>
+            <span>- Drummond</span>
+        </div>
+        <div class="testimonial">
+            <p>"Ecopetrol confía en sus soluciones logísticas por la cobertura regional y el trato profesional. Son los mejores en el sector."</p>
+            <span>- Ecopetrol</span>
+        </div>
+    </section>
+    <!-- Flecha para subir -->
+    <button id="scrollToTop" title="Volver arriba">↑</button>
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-nav">
+            <a href="#">Home</a> |
+            <a href="#">Servicios</a> |
+            <a href="#">Contratos</a> |
+            <a href="#">Contáctenos</a>
+        </div>
+        <div class="contact-info">
+            <p>Teléfono: +57 123 456 7890</p>
+            <p>Email: contacto@mensajeria.co</p>
+        </div>
+        <div class="maps">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." width="300" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        <p class="copyright">© 2025 Empresa de Mensajería. Todos los derechos reservados.</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
